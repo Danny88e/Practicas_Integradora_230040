@@ -15,6 +15,4 @@ Como actividad de la materia se desarrolló una línea de tiempo interactiva par
 
 ## Página interactiva
 
-Abre la [Línea de tiempo NEXT 2026](https://danny88e.github.io/Practicas_Integradora_230040/Congreso_NEXT_2026/Linea_de_Tiempo_NEXT_2026_Interactiva.html) directamente en el navegador. El enlace estará disponible después de publicar los cambios en GitHub Pages.
-
-El archivo HTML y los recursos gráficos de la página están incluidos en esta carpeta.
+Abre la [Línea de tiempo NEXT 2026](https://danny88e.github.io/Practicas_Integradora_230040/Congreso_NEXT_2026/Linea_de_Tiempo_NEXT_2026_Interactiva.html) o haz clic en [Abrir en GitHub Pages](https://danny88e.github.io/Practicas_Integradora_230040/Congreso_NEXT_2026/Linea_de_Tiempo_NEXT_2026_Interactiva.html). El sitio estará disponible al fusionar los cambios con `main` y publicarlos en GitHub Pages.
